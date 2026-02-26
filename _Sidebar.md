@@ -1,24 +1,25 @@
 # 📡 WolfpackCloud Monitoring
 
 ### Начало работы
-- [[Home|Главная]]
-- [[Architecture|Архитектура]]
+- [[Home]]
+- [[Architecture]]
 
 ### Установка
-- [[Installation|Агент на робота]]
-- [[Server-Setup|Серверная часть]]
-- [[Deployment-Options|Варианты деплоя]]
-- [[Local-Testing|Локальное тестирование]]
+- [[Installation]]
+- [[Server-Setup]]
+- [[Deployment-Options]]
+- [[Local-Testing]]
 
 ### Справочник
-- [[API-Reference|API Reference]]
-- [[Grafana-Dashboards|Grafana дашборды]]
+- [[API-Reference]]
+- [[Grafana-Dashboards]]
 
 ### Поддержка
-- [[Troubleshooting|Устранение неполадок]]
+- [[Troubleshooting]]
 
 ---
 
 ### Ссылки
-- [GitHub репозиторий](https://github.com/ShiWarai/WolfpackCloud-monitoring)
+- [GitHub](https://github.com/ShiWarai/WolfpackCloud-monitoring)
 - [WolfpackCloud](https://github.com/ShiWarai/WolfpackCloud)
+
